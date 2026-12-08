@@ -212,3 +212,43 @@ body{font-size:18px}
 .bus-screen figcaption strong{font-size:15px}
 .bus-screen figcaption span{font-size:14px}
 .bus-web-preview p:not(.eyebrow){font-size:15px}
+
+
+/* AI Manufacturing Copilot project card and case-study architecture */
+.visual-rag{background:radial-gradient(circle at 50% 40%,rgba(123,216,209,.18),transparent 55%),linear-gradient(135deg,#142b3c,#24535b)}
+.rag-card-diagram{width:min(84%,320px);padding:14px 16px;border:1px solid rgba(255,255,255,.18);border-radius:10px;background:rgba(7,22,34,.52);box-shadow:0 16px 35px rgba(0,0,0,.18);text-align:center;color:#e7f3f0}
+.rag-card-source,.rag-card-result,.rag-card-answer{padding:9px 10px;border:1px solid rgba(255,255,255,.17);border-radius:6px;background:rgba(255,255,255,.06)}
+.rag-card-source span{display:block;color:#82d6cc;font:8px var(--mono);letter-spacing:.08em;margin-bottom:4px}
+.rag-card-source strong{display:block;font:700 13px var(--display)}
+.rag-card-source small{display:block;color:#9fb2bf;font-size:10px;margin-top:3px}
+.rag-card-arrow{color:var(--teal);font-size:16px;line-height:1.45}
+.rag-card-split{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.rag-card-split span{padding:8px 5px;border:1px solid rgba(195,243,107,.24);border-radius:5px;color:#d6e9df;font:8px var(--mono)}
+.rag-card-result{color:var(--lime);font:9px var(--mono);letter-spacing:.04em}
+.rag-card-answer{background:rgba(123,216,209,.12);color:#c9f3ed;font:9px var(--mono);letter-spacing:.04em}
+.rag-hero .case-hero-grid{grid-template-columns:1.08fr .92fr;gap:42px}
+.rag-status-note{font-size:13px;color:#92a3b4;line-height:1.7;margin:18px 0 0;max-width:700px}
+.rag-visual{padding:17px}
+.rag-visual-source,.rag-visual-process,.rag-visual-output{padding:12px;border:1px solid rgba(255,255,255,.14);border-radius:8px;background:rgba(255,255,255,.045);text-align:center}
+.rag-visual-source span,.rag-visual-process span,.rag-visual-output span{display:block;color:#85d9d0;font:8px var(--mono);letter-spacing:.09em;margin-bottom:5px}
+.rag-visual-source strong,.rag-visual-process b,.rag-visual-output b{display:block;color:#edf5f7;font:700 12px var(--display);line-height:1.45}
+.rag-visual-source small,.rag-visual-process small{display:block;color:#9baebd;font-size:10px;margin-top:4px}
+.rag-visual-down{text-align:center;color:var(--teal);font-size:17px;line-height:1.45}
+.rag-visual-retrieval{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rag-visual-retrieval>div{padding:11px 8px;border:1px solid rgba(195,243,107,.2);border-radius:7px;background:rgba(195,243,107,.045);text-align:center}
+.rag-visual-retrieval span{display:block;color:var(--lime);font:8px var(--mono);letter-spacing:.08em;margin-bottom:5px}
+.rag-visual-retrieval b{display:block;color:#eaf1f3;font:700 11px var(--display)}
+.rag-visual-retrieval small{display:block;color:#9baebd;font-size:9px;margin-top:4px}
+.rag-visual-process.rag-rrf{border-color:rgba(195,243,107,.3);background:rgba(195,243,107,.06)}
+.rag-visual-output{border-color:rgba(123,216,209,.35);background:rgba(123,216,209,.09)}
+.rag-pipeline-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.rag-pipeline-grid article{padding:20px;background:#fff;border:1px solid #e1e7e3;border-radius:9px;min-height:185px}
+.rag-pipeline-grid article>span{display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:#eaf3ef;color:#39827b;font:10px var(--mono)}
+.rag-pipeline-grid h3{font:700 15px var(--display);color:#25384b;margin:20px 0 8px}
+.rag-pipeline-grid p{font-size:14px;line-height:1.75;color:#71808f;margin:0}
+.rag-retrieval-grid .case-integration{min-height:116px}
+.rag-safety-note{margin-top:20px;padding:18px 20px;border:1px solid rgba(255,255,255,.18);border-radius:8px;background:rgba(255,255,255,.045);color:#b4c2ce;font-size:14px;line-height:1.8}
+.rag-safety-note strong{color:#e9f4ee}
+.rag-context-grid .case-step{min-height:175px}
+@media(max-width:900px){.rag-hero .case-hero-grid{grid-template-columns:1fr .9fr;gap:27px}.rag-pipeline-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.rag-hero .case-hero-grid{grid-template-columns:1fr}.rag-visual{margin-top:3px}.rag-pipeline-grid{grid-template-columns:1fr}.rag-pipeline-grid article{min-height:auto}.rag-retrieval-grid{grid-template-columns:1fr}}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="Faryad Shah's RAG-based AI Manufacturing Knowledge & Troubleshooting Copilot using PDF ingestion, FAISS, Sentence Transformers, hybrid retrieval, RRF and Groq API.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI Manufacturing Knowledge & Troubleshooting Copilot | Faryad Shah">
+  <meta property="og:description" content="A RAG-based assistant for retrieving grounded guidance from industrial equipment manuals, currently in development.">
+  <meta property="og:url" content="https://faryadshahfs-byte.github.io/manufacturing-copilot.html">
+  <title>AI Manufacturing Copilot | Faryad Shah</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#top" aria-label="Faryad Shah home"><span class="brand-mark">FS</span><span>FARYAD SHAH<span class="brand-dot">.</span></span></a>
+      <nav class="nav-links" aria-label="Project navigation"><a href="index.html#work">Selected work</a><a href="index.html#about">About</a><a href="index.html#contact" class="nav-contact">Contact ↗</a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero rag-hero">
+      <div class="container">
+        <div class="case-crumb"><a href="index.html">PORTFOLIO</a><span>/</span><span>AI ENGINEERING CASE STUDY</span></div>
+        <div class="case-hero-grid">
+          <div>
+            <p class="eyebrow"><span class="status-pulse"></span> RETRIEVAL-AUGMENTED GENERATION / IN DEVELOPMENT</p>
+            <h1>Manufacturing knowledge & troubleshooting <span class="accent-text">copilot.</span></h1>
+            <p class="case-lead">A RAG-based assistant designed to help industrial engineers and maintenance teams find relevant guidance in equipment manuals and troubleshooting documentation. The initial knowledge base focuses on the Danfoss VLT AutomationDrive FC 302 operating guide.</p>
+            <div class="case-meta"><span>PYTHON</span><span>STREAMLIT</span><span>FAISS</span><span>SENTENCE TRANSFORMERS</span><span>HYBRID RETRIEVAL / RRF</span><span>GROQ API</span></div>
+            <div class="case-hero-actions">
+              <a class="button button-primary" href="https://github.com/faryadshahfs-byte/ai-manufacturing-copilot" target="_blank" rel="noopener noreferrer">Inspect project repository ↗</a>
+              <a class="button button-ghost" href="index.html#work">Back to selected work</a>
+            </div>
+            <p class="rag-status-note">Current status: in development. This page documents the implementation described in my project CV; it does not claim production deployment or validated industrial use.</p>
+          </div>
+          <aside class="case-visual rag-visual" aria-label="RAG architecture overview">
+            <div class="case-visual-head"><span>RAG PIPELINE / HIGH-LEVEL VIEW</span><strong>IN DEVELOPMENT</strong></div>
+            <div class="rag-visual-source"><span>DOCUMENT SOURCE</span><strong>Danfoss VLT AutomationDrive FC 302</strong><small>Operating guide · PDF</small></div>
+            <div class="rag-visual-down">↓</div>
+            <div class="rag-visual-process"><span>PDF INGESTION</span><b>Extract · clean · structure-aware chunking</b><small>Section-level metadata</small></div>
+            <div class="rag-visual-down">↓</div>
+            <div class="rag-visual-retrieval">
+              <div><span>SEMANTIC</span><b>Sentence Transformers</b><small>FAISS vector index</small></div>
+              <div><span>KEYWORD</span><b>Domain-aware search</b><small>Technical terminology</small></div>
+            </div>
+            <div class="rag-visual-down">↓</div>
+            <div class="rag-visual-process rag-rrf"><span>HYBRID RETRIEVAL</span><b>Reciprocal Rank Fusion (RRF)</b><small>Combined ranked context</small></div>
+            <div class="rag-visual-down">↓</div>
+            <div class="rag-visual-output"><span>GROQ API · STREAMLIT</span><b>Grounded answer with source references</b></div>
+            <p class="case-visual-note">Conceptual architecture based on the components described in the project CV. Inspect the repository for current code and implementation details.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-facts" aria-label="Project facts">
+      <div class="container case-facts-grid">
+        <div class="case-fact"><span>PROJECT TYPE</span><strong>RAG-based AI assistant</strong></div>
+        <div class="case-fact"><span>KNOWLEDGE SOURCE</span><strong>Industrial equipment manual</strong></div>
+        <div class="case-fact"><span>RETRIEVAL</span><strong>Semantic + keyword / RRF</strong></div>
+        <div class="case-fact"><span>PROJECT STATUS</span><strong>In development</strong></div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">01 / THE PROBLEM</p><h2>Make technical knowledge easier to find and use.</h2></div>
+          <p>Industrial equipment manuals contain detailed operating and troubleshooting information. The goal of this project is to provide a natural-language interface that helps engineers and maintenance teams locate relevant sections without manually searching through long documents.</p>
+        </div>
+        <div class="case-step-grid">
+          <article class="case-step"><span class="step-no">01 / SOURCE</span><h3>Start with equipment documentation</h3><p>The initial knowledge base uses the Danfoss VLT AutomationDrive FC 302 operating guide.</p></article>
+          <article class="case-step"><span class="step-no">02 / PREPARE</span><h3>Preserve document structure</h3><p>Extract and clean PDF text, then create structure-aware chunks with section-level metadata.</p></article>
+          <article class="case-step"><span class="step-no">03 / RETRIEVE</span><h3>Combine complementary search</h3><p>Use semantic retrieval and domain-aware keyword retrieval, combined through Reciprocal Rank Fusion.</p></article>
+          <article class="case-step"><span class="step-no">04 / RESPOND</span><h3>Ground the answer in sources</h3><p>Use retrieved context to generate source-referenced responses through an LLM-backed Streamlit interface.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section alt">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">02 / DOCUMENT PIPELINE</p><h2>Turn a PDF manual into a structured knowledge base.</h2></div>
+          <p>The document pipeline is described in the project CV as implemented: PDF ingestion, text extraction and cleaning, structure-aware chunking, and knowledge-base generation with section-level metadata.</p>
+        </div>
+        <div class="rag-pipeline-grid">
+          <article><span>01</span><h3>PDF ingestion</h3><p>Load the equipment guide as the source document for the knowledge base.</p></article>
+          <article><span>02</span><h3>Text extraction & cleaning</h3><p>Extract document text and prepare it for retrieval-oriented processing.</p></article>
+          <article><span>03</span><h3>Structure-aware chunking</h3><p>Split the content into meaningful segments while retaining section context.</p></article>
+          <article><span>04</span><h3>Section metadata</h3><p>Associate chunks with section-level metadata to support relevant retrieval and source references.</p></article>
+        </div>
+        <div class="case-callout"><strong>Why this matters:</strong> equipment troubleshooting depends on context. Retaining section information helps connect retrieved passages to the structure of the original manual instead of treating the document as an undifferentiated block of text.</div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">03 / RETRIEVAL DESIGN</p><h2>Use semantic and keyword search together.</h2></div>
+          <p>The project combines two retrieval approaches through Reciprocal Rank Fusion (RRF), aiming to retrieve both conceptually relevant passages and passages that contain important technical terms.</p>
+        </div>
+        <div class="case-integration-grid rag-retrieval-grid">
+          <article class="case-integration"><span class="integration-mark">V</span><div><h3>Semantic retrieval</h3><p>Sentence Transformers create embeddings, while FAISS provides the vector index used to retrieve semantically related document chunks.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">K</span><div><h3>Domain-aware keyword retrieval</h3><p>Keyword retrieval complements semantic search by helping surface passages containing relevant equipment terminology and identifiers.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">RRF</span><div><h3>Hybrid ranking</h3><p>Reciprocal Rank Fusion combines the retrieval result rankings into a unified set of candidate context.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">LLM</span><div><h3>Grounded response generation</h3><p>The Groq API is integrated with prompts designed for source-referenced troubleshooting responses and safety-oriented guardrails.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section dark">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow">04 / EVALUATION & SAFETY</p><h2>Evaluate retrieval before trusting the answer.</h2></div>
+          <p>The project CV states that evaluation scripts have been developed to test semantic retrieval, hybrid retrieval and the end-to-end RAG pipeline. Quantitative results are not presented here because no verified metrics were provided in the CV.</p>
+        </div>
+        <div class="case-hardening rag-checks">
+          <div class="case-hardening-item"><span>↗</span><p><strong>Retrieval comparisons:</strong> test semantic retrieval and hybrid retrieval separately.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>End-to-end evaluation:</strong> examine how retrieval affects the final RAG response.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Source grounding:</strong> check that responses are supported by retrieved manual sections.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Safety-oriented prompts:</strong> keep the assistant within a documentation-support role and avoid presenting it as an authority for unsafe actions.</p></div>
+        </div>
+        <div class="rag-safety-note"><strong>Scope and safety:</strong> This is an in-development engineering knowledge assistant, not a certified maintenance system or an autonomous controller. Its outputs must be checked against the applicable manufacturer documentation and the judgement of qualified personnel before any maintenance action.</div>
+      </div>
+    </section>
+
+    <section class="case-section alt">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">05 / ENGINEERING CONTEXT</p><h2>Connect AI engineering with industrial systems experience.</h2></div>
+          <p>This project draws on an intersection of applied AI and prior engineering work: electronics, industrial automation, robotics R&D, testing and technical troubleshooting.</p>
+        </div>
+        <div class="case-step-grid rag-context-grid">
+          <article class="case-step"><span class="step-no">AI / 01</span><h3>Retrieval architecture</h3><p>Document processing, embeddings, vector search, keyword retrieval and hybrid ranking.</p></article>
+          <article class="case-step"><span class="step-no">AI / 02</span><h3>LLM integration</h3><p>Groq API integration, prompt design, source references and safety-oriented guardrails.</p></article>
+          <article class="case-step"><span class="step-no">PRODUCT / 03</span><h3>Usable interface</h3><p>A Streamlit interface intended to make document-grounded question answering accessible to technical users.</p></article>
+          <article class="case-step"><span class="step-no">DOMAIN / 04</span><h3>Industrial context</h3><p>Applying systems thinking from electronics and automation to a technical-document use case.</p></article>
+        </div>
+        <div class="case-callout"><strong>Current boundary:</strong> the documented starting point is one equipment guide. Broader coverage across different equipment families, document versions and real maintenance workflows remains a validation task.</div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">06 / REPOSITORY & NEXT STEPS</p><h2>Inspect the code and follow the project as it develops.</h2></div>
+          <p>The repository is the source of truth for the implementation. This case study summarises the project description currently documented in my CV; it should be updated as the code, tests and evaluation evidence evolve.</p>
+        </div>
+        <div class="case-next">
+          <div><h3>AI Manufacturing Knowledge & Troubleshooting Copilot</h3><p>Review the source code, document pipeline, retrieval implementation and evaluation scripts.</p></div>
+          <a class="button button-primary" href="https://github.com/faryadshahfs-byte/ai-manufacturing-copilot" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a>
+        </div>
+        <div class="case-next">
+          <div><h3>More engineering work</h3><p>Explore product engineering, workflow automation and applied machine-learning projects.</p></div>
+          <a class="case-back" href="index.html#work">Back to selected projects →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html#top"><span class="brand-mark">FS</span><span>FARYAD SHAH<span class="brand-dot">.</span></span></a><span>Built with clarity, curiosity and code.</span><span>© <span id="year">2026</span> Faryad Shah</span></div></footer>
+  <script>document.querySelector('#year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

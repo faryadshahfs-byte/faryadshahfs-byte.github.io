@@ -4,7 +4,10 @@ A responsive, static portfolio website designed to showcase applied AI, automati
 
 ## Files
 
-- `index.html` — site content and semantic structure
+- `index.html` — homepage content and semantic structure
+- `admissions-automation.html` — detailed technical case study for the admissions workflow
+- `busdakhao.html` — BusDakhao product-engineering case study
+- `manufacturing-copilot.html` — RAG-based AI Manufacturing Copilot case study
 - `styles.css` — responsive layout and visual design
 - `script.js` — mobile navigation and current-year footer
 - `assets/favicon.svg` — favicon
@@ -33,6 +36,7 @@ Official guide: https://docs.github.com/en/pages/quickstart
 
 - Confirm that the LinkedIn URL in `index.html` points to the correct profile.
 - Add project-specific screenshots and concise architecture diagrams where available.
+- Keep the Manufacturing Copilot marked as in development until repository-level review, evaluation results and broader validation are complete.
 - Add public GitHub repository links for BusDakhao and Shina Voice AI only when those repositories are ready to share.
 - Replace or expand the project descriptions if implementation status changes.
 - Keep claims evidence-based. In particular, the Shina ASR work is described as research/data collection in progress, and the Vein Finder and heart-disease projects are not presented as clinical products.
