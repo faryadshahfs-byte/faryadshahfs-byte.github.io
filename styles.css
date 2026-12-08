@@ -114,3 +114,30 @@
 @media(max-width:900px){.bus-hero .case-hero-grid{grid-template-columns:1fr .72fr;gap:28px}.bus-hero-preview img{height:410px}.bus-screen-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bus-ticket-flow{grid-template-columns:1fr 18px 1fr;row-gap:12px}.bus-ticket-flow>b:nth-of-type(2){display:none}.bus-ticket-flow article:nth-of-type(3){grid-column:1}.bus-ticket-flow article:nth-of-type(4){grid-column:3}.bus-arch-features{grid-template-columns:1fr 1fr}}
 @media(max-width:680px){.bus-hero .case-hero-grid{grid-template-columns:1fr}.bus-hero-preview{justify-self:center;width:min(100%,330px)}.bus-hero-preview img{height:460px}.bus-architecture{padding:17px}.bus-arch-services{grid-template-columns:1fr}.bus-arch-features{grid-template-columns:1fr 1fr}.bus-ticket-flow{grid-template-columns:1fr;gap:8px}.bus-ticket-flow>b{transform:rotate(90deg);height:18px}.bus-ticket-flow>b:nth-of-type(2){display:block}.bus-ticket-flow article:nth-of-type(3),.bus-ticket-flow article:nth-of-type(4){grid-column:auto}.bus-screen-grid{grid-template-columns:1fr 1fr;gap:10px}.bus-screen{padding:8px}.bus-screen img{height:300px}.bus-screen figcaption{padding:10px 2px 3px}.bus-screen figcaption strong{font-size:11px}.bus-screen figcaption span{font-size:9px}.bus-web-preview{grid-template-columns:1fr;padding:16px;gap:15px}.bus-nav{display:none}}
 @media(max-width:390px){.bus-screen-grid{grid-template-columns:1fr}.bus-screen img{height:440px}}
+
+/* Readability pass: enlarge explanatory/body copy without changing display headings. */
+body{font-size:16px;line-height:1.7}
+.hero-lead{font-size:19px;line-height:1.75}
+.panel-caption p{font-size:13px;line-height:1.7}
+.section-intro{font-size:16px;line-height:1.8}
+.project-content>p{font-size:15px;line-height:1.8}
+.project-points span,.tag-list span{font-size:11px}
+.evidence-note{font-size:13px!important;line-height:1.75!important}
+.in-progress-item p{font-size:12.5px;line-height:1.75}
+.approach-card p{font-size:13px;line-height:1.85}
+.about-copy p{font-size:15px;line-height:1.85}
+.teaching-note{font-size:13px!important;line-height:1.75}
+.contact-inner p:not(.eyebrow){font-size:15px;line-height:1.75}
+.contact-secondary{font-size:13px}
+.case-lead{font-size:17px;line-height:1.85}
+.case-visual-note{font-size:12px;line-height:1.75}
+.case-section-head p{font-size:14px;line-height:1.85}
+.case-step p{font-size:13px;line-height:1.85}
+.case-integration p{font-size:13px;line-height:1.8}
+.case-callout{font-size:14px;line-height:1.85}
+.case-hardening-item p{font-size:13px;line-height:1.8}
+.case-next p{font-size:13px;line-height:1.7}
+.bus-arch-client small,.bus-arch-services article small{font-size:12px;line-height:1.65}
+.bus-ticket-flow article small{font-size:12px;line-height:1.75}
+.bus-screen figcaption span{font-size:12px;line-height:1.75}
+.bus-web-preview p:not(.eyebrow){font-size:13px;line-height:1.8}
