@@ -141,3 +141,74 @@ body{font-size:16px;line-height:1.7}
 .bus-ticket-flow article small{font-size:12px;line-height:1.75}
 .bus-screen figcaption span{font-size:12px;line-height:1.75}
 .bus-web-preview p:not(.eyebrow){font-size:13px;line-height:1.8}
+
+/* Readability pass 2: noticeable text-size increase only. Display headings are intentionally untouched. */
+body{font-size:18px}
+.nav-links{font-size:15px}
+.eyebrow{font-size:13px}
+.hero-lead{font-size:21px}
+.button{font-size:15px}
+.hero-meta{font-size:12px}
+.panel-top,.panel-bottom{font-size:11px}
+.caption-label{font-size:11px}
+.panel-caption strong{font-size:17px}
+.panel-caption p{font-size:15px}
+.hero-bottom-line{font-size:11px}
+.hero-bottom-line .container{font-size:10px}
+.section-intro{font-size:18px}
+.route-labels{font-size:10px}
+.project-overline{font-size:10px}
+.status{font-size:10px}
+.project-content>p{font-size:17px}
+.project-points span,.tag-list span{font-size:13px}
+.evidence-note{font-size:15px!important}
+.project-links a{font-size:13px}
+.metric-row span{font-size:11px}
+.in-progress-strip .eyebrow{font-size:10px}
+.in-progress-item strong{font-size:14px}
+.in-progress-item p{font-size:14.5px}
+.more-work{font-size:11px}
+.more-work a{font-size:13px}
+.approach-number{font-size:12px}
+.approach-card p{font-size:15px}
+.about-copy p{font-size:17px}
+.teaching-note{font-size:15px!important}
+.teaching-note span{font-size:11px}
+.about-highlights strong{font-size:13px}
+.about-highlights span{font-size:11px}
+.contact-inner p:not(.eyebrow){font-size:17px}
+.contact-secondary{font-size:15px}
+.footer-inner{font-size:11px}
+.footer-brand{font-size:12px}
+.case-crumb{font-size:12px}
+.case-lead{font-size:19px}
+.case-meta span{font-size:11px}
+.case-visual-head{font-size:11px}
+.case-flow-node b{font-size:13px}
+.case-flow-node small{font-size:10px}
+.case-flow-stack div{font-size:10px}
+.case-visual-note{font-size:14px}
+.case-fact span{font-size:10px}
+.case-fact strong{font-size:14px}
+.case-section-head p{font-size:16px}
+.case-step .step-no{font-size:12px}
+.case-step p{font-size:15px}
+.case-integration p{font-size:15px}
+.integration-mark{font-size:13px}
+.case-callout{font-size:16px}
+.case-hardening-item p{font-size:15px}
+.case-next p{font-size:15px}
+.case-back{font-size:13px}
+.bus-hero-preview figcaption{font-size:11px}
+.bus-hero-status{font-size:11px}
+.bus-arch-client span,.bus-arch-services article span{font-size:10px}
+.bus-arch-client small,.bus-arch-services article small{font-size:14px}
+.bus-arch-connector{font-size:10px}
+.bus-arch-features span{font-size:11px}
+.bus-ticket-flow article>span{font-size:12px}
+.bus-ticket-flow article strong{font-size:15px}
+.bus-ticket-flow article small{font-size:14px}
+.bus-evidence-line{font-size:12px}
+.bus-screen figcaption strong{font-size:15px}
+.bus-screen figcaption span{font-size:14px}
+.bus-web-preview p:not(.eyebrow){font-size:15px}
