@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="Technical case study by Faryad Shah: an n8n-powered admissions and interview scheduling automation integrating Google Sheets, Zoom, Gmail and Slack.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Admissions & Interview Automation | Faryad Shah">
+  <meta property="og:description" content="A practical workflow automation case study using n8n and connected business tools.">
+  <meta property="og:url" content="https://faryadshahfs-byte.github.io/admissions-automation.html">
+  <title>Admissions & Interview Automation | Faryad Shah</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#top" aria-label="Faryad Shah home"><span class="brand-mark">FS</span><span>FARYAD SHAH<span class="brand-dot">.</span></span></a>
+      <nav class="nav-links" aria-label="Project navigation"><a href="index.html#work">Selected work</a><a href="index.html#about">About</a><a href="index.html#contact" class="nav-contact">Contact ↗</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-crumb"><a href="index.html">PORTFOLIO</a><span>/</span><span>TECHNICAL CASE STUDY</span></div>
+        <div class="case-hero-grid">
+          <div>
+            <p class="eyebrow"><span class="status-pulse"></span> WORKFLOW AUTOMATION / PUBLIC REPOSITORY</p>
+            <h1>Admissions & interview <span class="accent-text">automation.</span></h1>
+            <p class="case-lead">An n8n workflow that connects application intake, field validation and interview coordination with the tools an admissions team already uses.</p>
+            <div class="case-meta"><span>N8N</span><span>GOOGLE SHEETS</span><span>ZOOM</span><span>GMAIL</span><span>SLACK</span></div>
+            <div class="case-hero-actions">
+              <a class="button button-primary" href="https://github.com/faryadshahfs-byte/Automated-Admissions-Interview-Scheduling-System" target="_blank" rel="noopener noreferrer">Inspect public repository ↗</a>
+              <a class="button button-ghost" href="index.html#work">Back to selected work</a>
+            </div>
+          </div>
+          <aside class="case-visual" aria-label="High-level workflow diagram">
+            <div class="case-visual-head"><span>WORKFLOW MAP / OVERVIEW</span><strong>PUBLIC CODE</strong></div>
+            <div class="case-flow">
+              <div class="case-flow-node"><b>Application</b><small>INTAKE</small></div>
+              <div class="case-flow-arrow" aria-hidden="true">→</div>
+              <div class="case-flow-node primary"><b>n8n</b><small>ORCHESTRATION</small></div>
+            </div>
+            <div class="case-flow" style="margin-top:9px">
+              <div class="case-flow-node"><b>Validate</b><small>APPLICATION FIELDS</small></div>
+              <div class="case-flow-arrow" aria-hidden="true">→</div>
+              <div class="case-flow-node"><b>Coordinate</b><small>INTERVIEW FLOW</small></div>
+            </div>
+            <div class="case-flow-stack"><div>GOOGLE SHEETS · RECORDS</div><div>ZOOM · MEETING LINK</div><div>GMAIL · CONFIRMATION</div><div>SLACK · HR ALERT</div></div>
+            <p class="case-visual-note">High-level view based on the workflow's documented purpose and integrations. Open the exported workflow in the repository to inspect the actual node configuration.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-facts" aria-label="Project facts">
+      <div class="container case-facts-grid">
+        <div class="case-fact"><span>PROJECT TYPE</span><strong>Workflow automation</strong></div>
+        <div class="case-fact"><span>ORCHESTRATION</span><strong>n8n</strong></div>
+        <div class="case-fact"><span>INTEGRATIONS</span><strong>4 connected tools</strong></div>
+        <div class="case-fact"><span>AVAILABILITY</span><strong>Public source code</strong></div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">01 / THE PROBLEM</p><h2>Reduce manual coordination across the admissions process.</h2></div>
+          <p>Admissions teams can spend time moving information between forms, spreadsheets, calendars and messages. This project brings those steps into a coordinated workflow.</p>
+        </div>
+        <div class="case-step-grid">
+          <article class="case-step"><span class="step-no">01 / INTAKE</span><h3>Capture applications</h3><p>Bring applicant information into an automated process instead of relying on repeated manual hand-offs.</p></article>
+          <article class="case-step"><span class="step-no">02 / VALIDATION</span><h3>Check submitted fields</h3><p>Validate application fields before the workflow moves forward to coordination tasks.</p></article>
+          <article class="case-step"><span class="step-no">03 / SCHEDULING</span><h3>Coordinate interviews</h3><p>Use the connected scheduling workflow to create Zoom meeting links for interviews.</p></article>
+          <article class="case-step"><span class="step-no">04 / COMMUNICATION</span><h3>Notify the people involved</h3><p>Send confirmation emails through Gmail and notify the HR team through Slack.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section alt">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">02 / SYSTEM COMPONENTS</p><h2>One workflow, multiple connected services.</h2></div>
+          <p>Each integration has a defined responsibility in the overall process. The public repository contains the workflow artefact and setup guidance.</p>
+        </div>
+        <div class="case-integration-grid">
+          <article class="case-integration"><span class="integration-mark">n8n</span><div><h3>Workflow orchestration</h3><p>Coordinates the workflow steps and connects the external services.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">GS</span><div><h3>Google Sheets</h3><p>Supports the application-data handling part of the admissions workflow.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">ZM</span><div><h3>Zoom</h3><p>Creates meeting links for interview coordination.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">GM</span><div><h3>Gmail</h3><p>Delivers confirmation messages as part of the communication flow.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">SL</span><div><h3>Slack</h3><p>Notifies HR so the team receives an operational update.</p></div></article>
+        </div>
+        <div class="case-callout"><strong>Implementation transparency:</strong> this page describes the project at the capability level supported by its public repository summary. It does not claim measured time savings, production traffic, retry guarantees, duplicate prevention or uptime figures. Inspect the exported n8n workflow for exact node-level behaviour.</div>
+      </div>
+    </section>
+
+    <section class="case-section dark">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow">03 / ENGINEERING REVIEW</p><h2>What I would verify before production use.</h2></div>
+          <p>A useful automation is not only about connecting APIs. It must also behave predictably when inputs or external services do not behave as expected.</p>
+        </div>
+        <div class="case-hardening">
+          <div class="case-hardening-item"><span>↗</span><p><strong>Input edge cases:</strong> test missing, malformed and unexpected application fields.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Duplicate submissions:</strong> define how repeated applications should be detected and handled.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Failure handling:</strong> test what happens when Sheets, Zoom, Gmail or Slack is unavailable.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Credential hygiene:</strong> keep API credentials in n8n's credential store and out of exported files.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Execution visibility:</strong> retain useful logs so failed runs can be diagnosed.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Human review:</strong> make ownership of admissions decisions and interview changes clear.</p></div>
+        </div>
+        <p class="case-visual-note">These are production-readiness checks and improvement opportunities, not claims that every control is already implemented in the published workflow.</p>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">04 / REPRODUCIBILITY</p><h2>Explore the implementation.</h2></div>
+          <p>The public repository is the source of truth for the exported workflow and its setup instructions.</p>
+        </div>
+        <div class="case-next">
+          <div><h3>Automated Admissions & Interview Scheduling System</h3><p>Open the workflow JSON and configuration guide, then inspect the implementation directly.</p></div>
+          <a class="button button-primary" href="https://github.com/faryadshahfs-byte/Automated-Admissions-Interview-Scheduling-System" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a>
+        </div>
+        <div class="case-next">
+          <div><h3>More engineering work</h3><p>Return to the portfolio to explore applied ML, product engineering and research work.</p></div>
+          <a class="case-back" href="index.html#work">Back to selected projects →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html#top"><span class="brand-mark">FS</span><span>FARYAD SHAH<span class="brand-dot">.</span></span></a><span>Built with clarity, curiosity and code.</span><span>© <span id="year">2026</span> Faryad Shah</span></div></footer>
+  <script>document.querySelector('#year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
