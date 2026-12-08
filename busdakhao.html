@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="BusDakhao: a Flutter and Firebase smart mobility MVP exploring route discovery, QR ticketing, passenger tracking simulation and passenger-safety workflows.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BusDakhao | Product Engineering Case Study — Faryad Shah">
+  <meta property="og:description" content="A smart mobility and passenger-safety MVP built with Flutter and Firebase.">
+  <meta property="og:url" content="https://faryadshahfs-byte.github.io/busdakhao.html">
+  <title>BusDakhao | Product Engineering Case Study — Faryad Shah</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#top" aria-label="Faryad Shah home"><span class="brand-mark">FS</span><span>FARYAD SHAH<span class="brand-dot">.</span></span></a>
+      <nav class="nav-links bus-nav" aria-label="Project navigation">
+        <a href="index.html#work">Selected work</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#screens">Screens</a>
+        <a href="index.html#contact" class="nav-contact">Contact ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero bus-hero">
+      <div class="container">
+        <div class="case-crumb"><a href="index.html">PORTFOLIO</a><span>/</span><span>PRODUCT ENGINEERING CASE STUDY</span></div>
+        <div class="case-hero-grid">
+          <div>
+            <p class="eyebrow"><span class="status-pulse"></span> FLUTTER · FIREBASE · SMART MOBILITY</p>
+            <h1>BusDakhao — building a <span class="accent-text">safer mobility experience.</span></h1>
+            <p class="case-lead">A smart public-transport MVP that brings route discovery, QR-based ticketing, passenger tracking workflows and safety features into one mobile experience.</p>
+            <div class="case-meta"><span>FLUTTER</span><span>FIREBASE AUTH</span><span>CLOUD FIRESTORE</span><span>QR TICKETING</span></div>
+            <div class="case-hero-actions">
+              <a class="button button-primary" href="#screens">Explore app screens ↓</a>
+              <a class="button button-ghost" href="index.html#work">Back to selected work</a>
+            </div>
+            <p class="bus-hero-status">STATUS: MVP IMPLEMENTATION · SELECTED FLOWS TESTED · PUBLIC DEMO NOT LINKED</p>
+          </div>
+          <figure class="bus-hero-preview">
+            <img src="busdakhao-home.webp" alt="BusDakhao home screen preview showing nearby buses, map, routes and safety navigation" fetchpriority="high">
+            <figcaption>Home-screen interface preview supplied for this project case study.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-facts" aria-label="Project facts">
+      <div class="container case-facts-grid">
+        <div class="case-fact"><span>PRODUCT TYPE</span><strong>Smart mobility MVP</strong></div>
+        <div class="case-fact"><span>MOBILE FRAMEWORK</span><strong>Flutter</strong></div>
+        <div class="case-fact"><span>BACKEND SERVICES</span><strong>Firebase Auth + Firestore</strong></div>
+        <div class="case-fact"><span>VALIDATION</span><strong>Selected flows tested</strong></div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">01 / THE PRODUCT PROBLEM</p><h2>Make everyday public-transport journeys easier to navigate and safer to manage.</h2></div>
+          <p>BusDakhao explores a joined-up passenger experience: find routes and stops, access tickets, follow a journey and reach safety tools without switching between unrelated screens.</p>
+        </div>
+        <div class="case-step-grid">
+          <article class="case-step"><span class="step-no">01 / DISCOVER</span><h3>Find routes and stops</h3><p>Give passengers a place to explore routes, nearby stops and journey options.</p></article>
+          <article class="case-step"><span class="step-no">02 / TICKET</span><h3>Use a QR ticket flow</h3><p>Support ticket purchase and a verifier flow that checks the ticket lifecycle.</p></article>
+          <article class="case-step"><span class="step-no">03 / TRACK</span><h3>Follow the journey</h3><p>Provide a passenger tracking experience; the current tracking demonstration uses a simulator.</p></article>
+          <article class="case-step"><span class="step-no">04 / SAFETY</span><h3>Surface safety tools</h3><p>Bring SOS, trusted contacts, stop ratings and other passenger-safety workflows into the app.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section alt" id="architecture">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">02 / SYSTEM ARCHITECTURE</p><h2>A Flutter client connected to Firebase services.</h2></div>
+          <p>This is a high-level view of the components confirmed in the current MVP. It deliberately avoids implying additional cloud services or live transport integrations that are not documented here.</p>
+        </div>
+        <div class="bus-architecture" role="img" aria-label="Architecture: Flutter application connects to Firebase Authentication and Cloud Firestore; app feature areas include routes, stops, tickets, tracking and safety">
+          <div class="bus-arch-client"><span>CLIENT APPLICATION</span><strong>Flutter mobile app</strong><small>Passenger-facing screens and feature workflows</small></div>
+          <div class="bus-arch-connector"><i></i><span>AUTHENTICATE & READ / WRITE APP DATA</span><i></i></div>
+          <div class="bus-arch-services">
+            <article><span>AUTHENTICATION</span><strong>Firebase Authentication</strong><small>Phone sign-in flow</small></article>
+            <article><span>DATA STORAGE</span><strong>Cloud Firestore</strong><small>App records and feature data</small></article>
+          </div>
+          <div class="bus-arch-features">
+            <span>ROUTES & STOPS</span><span>QR TICKETS</span><span>TRACKING SIMULATOR</span><span>SAFETY WORKFLOWS</span>
+          </div>
+        </div>
+        <div class="case-callout"><strong>Architecture boundary:</strong> Firebase phone authentication and Firestore integration are part of the working project. Passenger tracking is presented as a simulator in the current MVP; this page does not claim a production live-GPS fleet feed.</div>
+      </div>
+    </section>
+
+    <section class="case-section" id="ticket-flow">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">03 / A TESTED END-TO-END FLOW</p><h2>QR ticket verification with an explicit ticket lifecycle.</h2></div>
+          <p>The QR ticket path is one of the clearest functional demonstrations in the MVP because the verifier distinguishes a valid ticket from one that has already been used.</p>
+        </div>
+        <div class="bus-ticket-flow">
+          <article><span>01</span><strong>Purchase ticket</strong><small>Passenger completes the QR ticket purchase flow.</small></article>
+          <b aria-hidden="true">→</b>
+          <article><span>02</span><strong>Scan & verify</strong><small>Verifier reads the QR ticket and checks its state.</small></article>
+          <b aria-hidden="true">→</b>
+          <article><span>03</span><strong>VALID → USED</strong><small>A valid ticket is accepted and marked as used.</small></article>
+          <b aria-hidden="true">→</b>
+          <article class="bus-ticket-repeat"><span>04</span><strong>ALREADY USED</strong><small>A second scan identifies that the ticket was previously used.</small></article>
+        </div>
+        <p class="bus-evidence-line">Project test status: the VALID → USED → ALREADY USED sequence has been tested in the MVP.</p>
+      </div>
+    </section>
+
+    <section class="case-section alt">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">04 / FEATURE AREAS</p><h2>Connected passenger workflows, not just a route list.</h2></div>
+          <p>The following capabilities form the current MVP scope. Their inclusion describes implemented project modules; it does not imply a public transport service is operating at city scale.</p>
+        </div>
+        <div class="case-integration-grid bus-feature-grid">
+          <article class="case-integration"><span class="integration-mark">01</span><div><h3>Journey discovery</h3><p>Home dashboard, routes, stops and passenger-facing navigation.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">02</span><div><h3>Tickets & QR verification</h3><p>QR ticket purchase, scanner / verifier and ticket-use state handling.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">03</span><div><h3>Passenger tracking</h3><p>Tracking simulator for demonstrating passenger journey and bus-map interactions.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">04</span><div><h3>Emergency & trusted contacts</h3><p>SOS Firebase MVP and trusted-contact workflows.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">05</span><div><h3>Passenger safety</h3><p>Women Safety Mode, Night Travel Alert, nearby police and stop safety ratings.</p></div></article>
+          <article class="case-integration"><span class="integration-mark">06</span><div><h3>Community safety reports</h3><p>Community reporting workflow for sharing safety-related information.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section" id="screens">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">05 / INTERFACE WALKTHROUGH</p><h2>Key screens from the BusDakhao experience.</h2></div>
+          <p>These are interface captures supplied for the portfolio walkthrough. Values visible inside the screens—such as route codes, ETAs, bus counts and profile statistics—are sample / demonstration content, not verified production telemetry or real usage analytics.</p>
+        </div>
+        <div class="bus-screen-grid">
+          <figure class="bus-screen"><img src="busdakhao-home.webp" alt="BusDakhao home dashboard with search, nearby buses and bottom navigation" loading="lazy"><figcaption><strong>Home dashboard</strong><span>Search, nearby-bus cards, routes, stops and navigation entry points.</span></figcaption></figure>
+          <figure class="bus-screen"><img src="busdakhao-live-map.webp" alt="BusDakhao live map interface preview with route lines and bus markers" loading="lazy"><figcaption><strong>Map & tracking interface</strong><span>Route lines and bus-marker presentation; current tracking test uses a simulator.</span></figcaption></figure>
+          <figure class="bus-screen"><img src="busdakhao-route-finder.webp" alt="BusDakhao route finder screen preview" loading="lazy"><figcaption><strong>Route finder</strong><span>Origin and destination inputs with route cards and journey information.</span></figcaption></figure>
+          <figure class="bus-screen"><img src="busdakhao-safety-center.webp" alt="BusDakhao safety center with SOS, share trip, women safety and nearby police options" loading="lazy"><figcaption><strong>Safety center</strong><span>SOS entry point, share-trip, Women Safety Mode, issue reporting and nearby-police options.</span></figcaption></figure>
+          <figure class="bus-screen"><img src="busdakhao-home-stops.webp" alt="BusDakhao home screen preview showing nearby buses and nearby stops" loading="lazy"><figcaption><strong>Nearby buses & stops</strong><span>Additional home-screen view for nearby-bus cards and stop summaries.</span></figcaption></figure>
+
+        </div>
+        <div class="bus-web-preview">
+          <div><p class="eyebrow dark-eyebrow">LOCAL DEVELOPMENT PREVIEW</p><h3>Phone sign-in entry screen</h3><p>A browser capture from a local development session. It is not a publicly hosted web demo.</p></div>
+          <img src="busdakhao-web-signin-local.webp" alt="BusDakhao local web sign-in preview with phone and email sign-in options" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section dark">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow">06 / ENGINEERING NOTES</p><h2>What the MVP demonstrates—and what remains before production.</h2></div>
+          <p>A credible product case study separates tested functionality from future integration work. The next steps below are presented as engineering priorities, not completed features.</p>
+        </div>
+        <div class="case-hardening bus-hardening">
+          <div class="case-hardening-item"><span>✓</span><p><strong>Implemented:</strong> Firebase phone authentication and Firestore integration.</p></div>
+          <div class="case-hardening-item"><span>✓</span><p><strong>Tested:</strong> QR ticket state transition from VALID to USED and repeat-scan detection as ALREADY USED.</p></div>
+          <div class="case-hardening-item"><span>✓</span><p><strong>Demonstrated:</strong> passenger tracking simulator and core route / stop / ticket screens.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Next:</strong> connect a verified live-GPS data source before presenting fleet tracking as operational.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Next:</strong> complete end-to-end testing for role permissions, ticket edge cases and safety flows.</p></div>
+          <div class="case-hardening-item"><span>↗</span><p><strong>Next:</strong> document data privacy, location consent, monitoring and production deployment procedures.</p></div>
+        </div>
+        <p class="case-visual-note">Current public evidence: this portfolio page includes supplied interface captures. A public source-code repository and hosted interactive demo are not linked yet.</p>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <div class="case-section-head">
+          <div><p class="eyebrow dark-eyebrow">07 / PROJECT SUMMARY</p><h2>What I built and what I learned.</h2></div>
+          <p>BusDakhao brings together mobile engineering, Firebase-backed app flows and public-transport product thinking in a single MVP.</p>
+        </div>
+        <div class="case-next">
+          <div><h3>My engineering focus</h3><p>Integrating authentication, database-backed workflows, QR ticket state handling, passenger tracking simulation and safety-focused features.</p></div>
+          <a class="button button-primary" href="index.html#work">Explore more projects ↗</a>
+        </div>
+        <div class="case-next">
+          <div><h3>Interested in reviewing the project?</h3><p>The interactive build is currently demonstrated in a local development environment. Public source and hosted demo links will be added when they are ready for external review.</p></div>
+          <a class="case-back" href="index.html#contact">Contact Faryad →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html#top"><span class="brand-mark">FS</span><span>FARYAD SHAH<span class="brand-dot">.</span></span></a><span>Built with clarity, curiosity and code.</span><span>© 2026 Faryad Shah</span></div></footer>
+</body>
+</html>
